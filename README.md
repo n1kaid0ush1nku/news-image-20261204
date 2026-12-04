@@ -1,7 +1,8 @@
 # The Daily Globe — Friday 4 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261204-blue)](https://make.fun/c/news-image-20261204)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/n1kaid0ush1nku/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/n1kaid0ush1nku/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One image that sums up the world's news of **Friday 4 December 2026**:
 a newspaper front page, drawn by a program.
@@ -53,3 +54,7 @@ as `entry.png`, after verifying it is a whole PNG or JPEG of at most
 | `SOURCES.md` | Every story with its outlet and date |
 | `LICENSE` | MIT |
 | `.makefun/owner.json` | Claim file naming the payout wallet |
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=89k0z65b&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
